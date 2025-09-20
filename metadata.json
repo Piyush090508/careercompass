@@ -1,0 +1,8 @@
+{
+  "name": "CareerCompass",
+  "description": "An AI-powered career counseling platform that provides personalized assessments, career path generation, and an interactive AI counselor to guide users on their professional journey.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
